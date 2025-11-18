@@ -1,0 +1,196 @@
+# System files
+##################
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Linux
+*~
+
+# IDEs and editors
+##################
+# JetBrains IDEs (IntelliJ, PyCharm, etc.)
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Eclipse
+.project
+.classpath
+.csettings
+
+# NetBeans
+nbproject/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+
+# Emacs
+*~
+
+# Vim
+*.swp
+*.swo
+.vim/
+
+# VS (Visual Studio)
+##################
+.vs/
+.vs2017/
+.vs2019/
+.vs2015/
+.vscode/
+
+# JetBrains IDEs (IntelliJ, PyCharm, etc.)
+.idea/
+
+# Build and dependency directories
+##################
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+env.bak/
+venv.bak/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Ruby
+*.gem
+*.rbc
+.rvm/
+.bundle/
+log/
+tmp/
+
+# PHP
+vendor/
+
+# Go
+bin/
+pkg/
+*.exe
+*.test
+
+# Rust
+target/
+
+# Docker
+##################
+# Docker
+*.log
+docker-compose.override.yml
+
+# Logs
+##################
+*.log
+
+# Compiled Object files
+##################
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# C++ IDEs
+##################
+# CodeBlocks
+*.depend
+*.cbp
+
+# CLion
+.idea/
+
+# Compilation output directories
+##################
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build/
+
+# Unity3D
+##################
+# Unity
+*.csproj
+*.sln
+*.userprefs
+Library/
+Temp/
+obj/
+Build/
+Builds/
+user.settings
+
+# Unreal Engine
+##################
+# Unreal Engine
+*.uproject
+Saved/
+DerivedDataCache/
+Intermediate/
+
+# Other
+##################
+# Npm package lock file
+package-lock.json
+
+# Yarn lock file
+yarn.lock
+
+# Poetry (Python)
+poetry.lock
+
+# Maven (Java)
+*.iml
+
+# Gulp
+node_modules/
+
+# System files
+##################
+# Windows Installer
+Thumbs.db
+ehthumbs.db
+
+# Linux File system
+*~
+
+# macOS Finder
+.DS_Store
